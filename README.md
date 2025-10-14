@@ -1,5 +1,6 @@
 # Temporal Workflow Replay Debugger
-<img src="docs/images/logo.svg" alt="Temporal Debugger Logo" width="200">
+
+[![Static Badge for Temporal Code Exchange](https://img.shields.io/badge/Temporal-Code_Exchange_Featured-blue?style=flat-square&logo=temporal&labelColor=141414&color=444CE7)](https://temporal.io/code-exchange/temporal-workflow-replay-debugger)
 
 <a href="https://marketplace.visualstudio.com/items?itemName=phuongdnguyen.temporal-workflow-replay-debugger"><img src="https://img.shields.io/badge/Install%20from%20VS%20Code%20Marketplace-007ACC?logo=visual-studio-code&logoColor=white" alt="Install from VS Code Marketplace"></a>
 [![Go Replayer](https://pkg.go.dev/badge/github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go.svg)](https://pkg.go.dev/github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go)
