@@ -8,7 +8,6 @@
 [![Typescript Replayer](https://badge.fury.io/js/@phuongdnguyen%2Freplayer-adapter-nodejs.svg)](https://badge.fury.io/js/@phuongdnguyen%2Freplayer-adapter-nodejs)
 
 ## Introduction
-TLDR: watch the [demo](https://www.youtube.com/watch?v=8XKKz0iotow&t=50s).
 
 A comprehensive debugging solution that enables step-through debugging of [Temporal](https://github.com/temporalio/temporal) workflows. Unlike traditional debuggers that aren't aware of Temporal's execution model, this debugger provides a seamless development experience by allowing you to set breakpoints, inspect variables, and trace execution flow within your workflow code.
 
@@ -20,7 +19,7 @@ This debugger solves these challenges by leveraging the **workflow replayer** - 
 
 ## Key Features
 
-- **Multi-language Support**: Works with Go, TypeScript/Node.js, and Python via adapters
+- **Multi-language Support**: Works with Go, TypeScript/Node.js, and Python
 - **VS Code Extension**: Open a panel, load history, set event breakpoints, and replay with your adapter
 - **History Event-based Breakpoints**: Set breakpoints on specific workflow history events
 
@@ -51,18 +50,6 @@ This debugger solves these challenges by leveraging the **workflow replayer** - 
    ```bash
    tdlv --lang=go --install
    ```
-
-### IDE Plugins
-
-**VS Code** : 
-<a href="https://marketplace.visualstudio.com/items?itemName=phuongdnguyen.temporal-workflow-replay-debugger"><img src="https://img.shields.io/badge/Install%20from%20VS%20Code%20Marketplace-007ACC?logo=visual-studio-code&logoColor=white" alt="Install from VS Code Marketplace"></a>
-
-### Replayers
-
-**Use language-specific replayers to debug your workflows:**
-- **Go**: [github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go](https://pkg.go.dev/github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go) [![Go Reference](https://pkg.go.dev/badge/github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go.svg)](https://pkg.go.dev/github.com/phuongdnguyen/temporal-workflow-replay-debugger/replayer-adapter-go)
-- **Python**: [temporal-replayer-adapter-python](https://pypi.org/project/temporal-replayer-adapter-python/) [![PyPI version](https://badge.fury.io/py/temporal-replayer-adapter-python.svg)](https://badge.fury.io/py/temporal-replayer-adapter-python)
-- **TypeScript**: [@phuongdnguyen/replayer-adapter-nodejs](https://www.npmjs.com/package/@phuongdnguyen/replayer-adapter-nodejs) [![npm version](https://badge.fury.io/js/@phuongdnguyen%2Freplayer-adapter-nodejs.svg)](https://badge.fury.io/js/@phuongdnguyen%2Freplayer-adapter-nodejs)
 
 ## Usage
 
@@ -98,7 +85,7 @@ Tested language version
 
 #### TypeScript
 
-Create a small `replayer.ts` in your project that runs the Tyepscript replayer adapter in IDE mode and registers your workflow function, for example:
+Create a small `replayer.ts` in your project that runs the Typescript replayer adapter in IDE mode and registers your workflow function, for example:
 
 1. Install the replayer first:
 
@@ -351,7 +338,6 @@ This approach provides accurate debugging of the exact execution that occurred, 
 ### Project Structure
 
 - **tdlv/**: Intercept message from language debugger
-- **jetbrains-plugin/**: JetBrains Plugin (support Go)
 - **vscode-debugger-extension**: VS Code Extension (support Go, Python, Js/TS)
 - **replayer-adapter-go/**: Inject sentinel breakpoints for Temporal Go SDK
 - **replayer-adapter-python/**: Inject sentinel breakpoints for Temporal Python SDK
